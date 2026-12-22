@@ -4,7 +4,7 @@
 
 > ⚠️ **Status:** theoretical design and feasibility study. No physical prototype has been tested yet, so no removal or disinfection efficiency is claimed.
 
-![HydroShift Max model](final photo.jpeg)
+![HydroShift Max model](hydro.jpeg)
 
 ## 🔄 Treatment Sequence
 
